@@ -14,7 +14,7 @@
         loadstring(game:HttpGet("https://raw.githubusercontent.com/ИМЯ/РЕПОЗИТОРИЙ/main/loader.lua"))()
 ]]
 
-local BASE = "https://YOUR-WORKER.YOUR-ACCOUNT.workers.dev" -- адрес твоего Worker, без слеша в конце
+local BASE = "https://nagibator-w1.kirill2708sam.workers.dev" -- адрес твоего Worker, без слеша в конце
 
 local Players = game:GetService("Players")
 local HttpService = game:GetService("HttpService")
